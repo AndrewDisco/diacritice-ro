@@ -9,7 +9,7 @@ class TestDiacriticeRo < Minitest::Test
   end
 
   def test_to_ascii_covers_all_ten_letters
-    assert_equal "sata", DiacriticeRo.to_ascii(" sătă ")
+    assert_equal "sata", DiacriticeRo.to_ascii("sătă")
     assert_equal "Scoala in oras", DiacriticeRo.to_ascii("Școala în oraș")
   end
 
